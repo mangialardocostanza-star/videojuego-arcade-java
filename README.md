@@ -6,8 +6,8 @@ Este es mi proyecto de videojuego arcade hecho en Java usando Java Swing para la
 Es un clon sencillo de *Breakout*/*Arkanoid*: tienes una paleta abajo y una pelota que va rebotando. La idea es romper todos los bloques de arriba sin que se te caiga la pelota. Cada bloque que rompes suma 100 puntos y empiezas con 3 vidas. Cuando ganas o pierdes te pide tu nombre para guardar el puntaje en la tabla.
 
 Controles
-- Flecha izquierda / A**: Mover la paleta a la izquierda
-- Flecha derecha / D**: Mover la paleta a la derecha
+- Flecha izquierda / A: Mover la paleta a la izquierda
+- Flecha derecha / D: Mover la paleta a la derecha
 - Espacio: Empezar a jugar o volver a jugar cuando termina la partida
 
 ¿Qué hay en cada archivo?
